@@ -1,0 +1,50 @@
+{
+  "name": "coopani-world-memory-keeper",
+  "version": "0.1.9",
+  "type": "module",
+  "description": "整理记忆文件的世界：清点 memory/ 的文件、找同一件事写在几处的、按索引格式给归档与合并建议。只读，不动文件。",
+  "author": "雨空",
+  "license": "MIT",
+  "maintainers": [
+    {
+      "name": "雨空"
+    }
+  ],
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "ENV_PROMPT.md"
+  ],
+  "keywords": [
+    "cortico-world",
+    "cortico",
+    "coopanion",
+    "memory"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "记忆整理",
+    "icon": "assets/icon.svg",
+    "tags": [],
+    "locales": {
+      "zh": {
+        "displayName": "记忆整理",
+        "description": "### 记忆整理\n\n给大肥鱼用的整理工具：清点 `memory/` 里有什么、找出同一件事写在几处的、按索引格式给出归档与合并建议。三个工具都只读，不会自己改文件。"
+      },
+      "en": {
+        "displayName": "Memory Keeper",
+        "description": "### Memory Keeper\n\nRead-only helpers for tidying the pet's memory folder: inventory, duplicate detection and a tidy-up plan."
+      }
+    }
+  }
+}
